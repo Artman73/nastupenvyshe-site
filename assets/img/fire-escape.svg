@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" role="img" aria-label="Инженерная схема пожарной лестницы">
+  <rect width="600" height="440" fill="#ff5a1f"/>
+  <g fill="none" stroke="#11120f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M60 377h480" stroke-width="6"/>
+    <path d="M124 377V89h44v288M432 377V89h44v288"/>
+    <path d="M124 89h352M124 377h352"/>
+    <path d="M146 128h308M146 194h308M146 260h308M146 326h308"/>
+    <path d="M146 377h78V326h70V260h68V194h92M224 377v-51h70v-66h68v-66h92" stroke-width="5"/>
+    <path d="M168 110l-12-21M190 110l-12-21M212 110l-12-21M234 110l-12-21M256 110l-12-21M278 110l-12-21M300 110l-12-21M322 110l-12-21M344 110l-12-21M366 110l-12-21M388 110l-12-21M410 110l-12-21M432 110l-12-21" stroke-width="2.2"/>
+  </g>
+  <g fill="#11120f" font-family="Arial, sans-serif">
+    <text x="38" y="40" font-size="15" font-weight="700" letter-spacing="2">СТАЦИОНАРНАЯ МЕТАЛЛИЧЕСКАЯ</text>
+    <text x="38" y="75" font-size="37" font-weight="800">ПОЖАРНАЯ ЛЕСТНИЦА</text>
+    <text x="38" y="417" font-size="13" font-weight="700" letter-spacing="1.2">ПО ПАРАМЕТРАМ ОБЪЕКТА · ДОСТАВКА · МОНТАЖ</text>
+  </g>
+  <g fill="#11120f">
+    <circle cx="504" cy="66" r="7"/>
+    <path d="M504 79v20M504 99h14" fill="none" stroke="#11120f" stroke-width="3"/>
+  </g>
+</svg>
